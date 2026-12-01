@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fishing Assistant</string>
+    <string name="accessibility_description">
+        Cho phép Fishing Assistant thực hiện thao tác chạm theo yêu cầu của người dùng.
+    </string>
+</resources>
